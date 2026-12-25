@@ -66,3 +66,6 @@ Divya Potghan
 📝 Note
 
 This project uses PHP and MySQL. It requires a PHP-supported hosting environment to run. GitHub Pages supports static websites only.
+## 📸 Project Screenshot
+
+![Smart Farming Hub Home Page](home-page.png)
