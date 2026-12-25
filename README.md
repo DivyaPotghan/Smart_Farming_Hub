@@ -72,3 +72,4 @@ This project uses PHP and MySQL. It requires a PHP-supported hosting environment
 ## 🔐 Login Page
 
 ![Login Page](login-page.png)
+
