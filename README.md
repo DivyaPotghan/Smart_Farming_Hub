@@ -78,4 +78,7 @@ This project uses PHP and MySQL. It requires a PHP-supported hosting environment
 ## 👨‍🌾 Seller Dashboard
 
 ![Seller Dashboard](seller-dashboard.png)
+## 🛍️ Marketplace
+
+![Marketplace](marketplace.png)
 
