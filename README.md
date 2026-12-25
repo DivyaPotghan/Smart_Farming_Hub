@@ -69,3 +69,6 @@ This project uses PHP and MySQL. It requires a PHP-supported hosting environment
 ## 📸 Project Screenshot
 
 ![Smart Farming Hub Home Page](home-page.png)
+## 🔐 Login Page
+
+![Login Page](login-page.png)
